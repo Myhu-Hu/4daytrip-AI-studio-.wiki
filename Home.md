@@ -1,6 +1,8 @@
 Four-Day Northeast Coast Itinerary
+Google AI Studio Gemini 2.5 Pro
 
 你是一個網頁設計師要設計一個個人用的四天旅遊的資訊網頁，規劃一個四天三夜台灣東北角的旅遊行程，第一天(8/9)早上從台南坐車到瑞芳玩，當晚4個人住瑞芳 北岸民宿 ，第二天上午可以繼續瑞芳的景點之後往基隆走，當晚(8/10)住宿基隆  享住新大華館 ，第三天(8/11)早上去和平公園走走後去最北角富基漁港那附近走海線行程 晚上住 北投馥悦温泉酒店 ，(8/12) 回新北鶯歌那邊玩一下 最後快樂回台南。生成一個網頁包括景點特色，行程概觀、餐廳、 酒店與交通等等規劃資訊的網頁。台灣東北角用google map 顯示要標出這四天會到訪的景點與行程規劃，以此當網頁最下端的參考地圖，標題用一個岩岸海景美麗照片當做背景
+
 [journey.tw]
 (https://www.google.com/url?sa=E&q=https%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHMg99rv_-2GugKzHTJp6ms46h0DRwT3FGjR1nyl2wtGUJ6zVi_3XrP0TpoGwE_vH1YpbvAtzE54t7Y0-721RdhyL5Jtvh6P4qdIGe79FcMiMLtMbW4ji74HA%3D%3D)
 
